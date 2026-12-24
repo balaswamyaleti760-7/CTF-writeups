@@ -1,6 +1,6 @@
 
 
-# IB Series 1 – Linux CTF | Penetration Testing Report
+# IB Series 1 – Linux Machine Penetration Testing 
 
 ![Category](https://img.shields.io/badge/Category-Network%20Penetration%20Testing-blue)
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-black)
