@@ -1,7 +1,7 @@
 
 # Reacher Machine – SQL Injection Bypass Authentication
 
-## Overview
+## Project Overview
 
 This repository documents my assessment of the **Reacher** machine. The main finding was an **SQL Injection vulnerability** in the Admin Login page under `/secrets/`. The authentication bypass exposed clues that led to SSH access and, later, root-level access.
 
@@ -17,25 +17,11 @@ This repository documents my assessment of the **Reacher** machine. The main fin
 | Vector | `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H` |
 | Impact | Admin-panel access, SSH access, and root-level compromise |
 
-## Assessment Summary
+## Assessment Methodology
 
 ### 1. Identify open services
 
-I performed an Nmap scan against the target to identify open ports and running services.
-
-The report recorded these open TCP ports:
-
-- `22` – SSH
-- `25` – SMTP
-- `80` – HTTP
-- `110` – POP3
-- `119` – NNTP
-- `143` – IMAP
-- `465` – SMTPS
-- `563` – SNEWS
-- `587` – Submission
-- `993` – IMAPS
-- `995` – POP3S
+Performed an Nmap scan against the target to identify open ports and running services.
 
 ![Nmap service scan](./Screenshots/01-nmap-scan.png)
 
