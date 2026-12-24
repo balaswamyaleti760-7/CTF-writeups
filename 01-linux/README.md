@@ -303,21 +303,7 @@ The penetration testing assessment was successfully completed within the authori
 **Overall Result:** Successful privilege escalation and complete system compromise were achieved within the authorized CTF lab environment.
 
 
-## Conclusion
-
-This assessment provided practical experience in Linux penetration testing, network enumeration, authentication security testing, SSH exploitation, and privilege escalation.
-
-The exercise demonstrated how weak credentials, information disclosure, and excessive sudo permissions can be combined to compromise a Linux system.
-
-It also highlighted the importance of strong authentication, secure system configurations, least-privilege access, and continuous security monitoring.
-
----
-
-## Disclaimer
-
-This project is intended strictly for educational purposes, cybersecurity learning, and authorized penetration testing environments.
-
-All testing activities were performed against an intentionally vulnerable CTF lab machine. Do not perform similar testing against systems without proper authorization.
+**Disclaimer:** This project was performed in an authorized CTF lab environment for educational and cybersecurity learning purposes only.
 
 ---
 
