@@ -1,6 +1,5 @@
 
-
-# IB Series 1 – Linux Machine Penetration Testing 
+# IB Series 1 – Misconfiguration Analysis and Exploitation
 
 ![Category](https://img.shields.io/badge/Category-Network%20Penetration%20Testing-blue)
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-black)
