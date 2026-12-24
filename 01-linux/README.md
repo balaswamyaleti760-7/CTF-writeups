@@ -11,7 +11,7 @@
 
 ---
 
-## 1. Project Overview
+## Project Overview
 
 This project demonstrates a practical penetration testing assessment performed against the IB Series 1 Linux machine in an authorized CTF lab environment.
 
