@@ -19,7 +19,7 @@ This repository documents my assessment of the **Reacher** machine. The main fin
 
 ## Assessment Methodology
 
-### 1. Identify open services
+### 1. Identify Open Services
 
 Performed an Nmap scan against the target to identify open ports and running services.
 
@@ -47,13 +47,16 @@ The application accepted the test input and displayed a successful administrativ
 
 ![Successful Admin Panel access](./Screenshots/05-admin-panel-access.png)
 
+**Result:** Authentication bypass confirmed in the authorized lab environment.
+
 ### 5. Obtain SSH access
 
-The Admin Panel contained clues that revealed credentials for the `rocket` account. I used the discovered account details to establish an SSH session with the Reacher machine.
+The Admin Panel displayed a clue involving Rocket and Groot. Following the clue identified credentials for the `rocket` account. The credential value is intentionally omitted from this public write-up.
 
-**Credential values are intentionally redacted in this public write-up.**
+The recovered account was used to establish an SSH session to the target. The shell prompt confirmed access as the `rocket` user.
 
 ![SSH access](./Screenshots/06-ssh-access.png)
+**Result:** Authenticated SSH access and a low-privileged shell obtained.
 
 ### 6. Privilege escalation
 
