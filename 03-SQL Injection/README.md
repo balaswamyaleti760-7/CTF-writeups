@@ -51,17 +51,15 @@ I opened the discovered `/secrets/` resource and identified the Admin Login form
 
 ![Admin Login page](./Screenshots/03-admin-login-page.png)
 
-### 4. SQL Injection – Authentication Bypass
+### 4. Exploitation — SQL Injection Authentication Bypass
 
-I tested the username field for SQL Injection. The input was interpreted as part of the application's authentication query, allowing the login control to be bypassed without valid administrator credentials.
-
-The application displayed:
-
-**“Successfully logged into admin account.”**
+The username field was tested with a SQL-injection-style input to determine whether user-controlled input was being handled safely by the application's authentication logic.
 
 This confirmed access to the Admin Panel.
 
 ![SQL Injection test](./Screenshots/04-sqli-test.png)
+
+The application accepted the test input and displayed a successful administrative login message. The **Admin Panel** became accessible.
 
 ![Successful Admin Panel access](./Screenshots/05-admin-panel-access.png)
 
@@ -73,7 +71,7 @@ The Admin Panel contained clues that revealed credentials for the `rocket` accou
 
 ![SSH access](./Screenshots/06-ssh-access.png)
 
-### 6. Privilege escalation to root
+### 6. Privilege escalation
 
 After obtaining SSH access, I examined additional clues on the machine. One clue referred to listening to the song **“Hall of Fame” by will.i.am**. The hint indicated that a word used in class would help identify the root user's password.
 
@@ -83,7 +81,14 @@ Using the clue, I obtained root-level access and accessed `rootflag.txt`.
 
 ![Root password clue](./Screenshots/07-root-clue.png)
 
+### 7. Root Access Verification
+
+Following the supplied clue led to successful root login in the lab. The root shell and the presence of `rootflag.txt` confirmed root-level access. The flag value is redacted.
+
 ![Root access – sensitive values redacted](./Screenshots/08-root-access-redacted.png)
+
+**Result:** Full root-level access obtained in the training environment.
+
 
 ## Impact
 
