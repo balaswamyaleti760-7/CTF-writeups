@@ -7,8 +7,16 @@ This repository documents my assessment of the **Reacher** machine. The main fin
 
 > **Lab-use note:** This write-up is based on a controlled CTF/lab exercise. IP addresses have been redacted from the screenshots. Account passwords and the root flag are intentionally omitted from this public version.
 
-## Vulnerability Details
+## Target Information & Tools
 
+**Machine:** Reacher  
+**Category:** CTF – Web Application Security / Linux Privilege Escalation  
+**Environment:** Authorized, isolated training-lab virtual machine (VirtualBox)  
+**Target OS:** Linux  
+**Tools Used:** Nmap, DIRB, SSH  
+**Status:** Completed – Successfully obtained administrative access, SSH user access, and root access.
+
+## Vulnerability Details
 | Item | Details |
 |---|---|
 | Vulnerability | SQL Injection – Authentication Bypass |
@@ -102,9 +110,4 @@ Overall, this vulnerability chain could result in complete compromise of the Rea
 - Practiced SSH access and Linux privilege-escalation investigation.
 - Reviewed the impact and remediation of a chained vulnerability.
 
----
-
-**Machine:** Reacher  
-**Category:** CTF / Web Application Security  
-**Primary vulnerability:** SQL Injection  
-**Tools mentioned in the report:** Nmap, DIRB, SSH
+----
