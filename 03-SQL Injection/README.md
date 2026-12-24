@@ -101,7 +101,7 @@ Overall, this vulnerability chain could result in complete compromise of the Rea
 4. Restrict SSH access and enforce the principle of least privilege for user accounts.
 5. Protect sensitive files and information, and perform regular security testing.
 
-## Final outcome
+## Final key Outcomes:
 This project demonstrates practical knowledge of:
 
 - Identified open services using Nmap.
