@@ -201,7 +201,7 @@ f4e690f638c01bd8a19fb1349d40519c
 
 ---
 
-### 5 Privilege Escalation – Sudo Misconfiguration
+## 5 Privilege Escalation – Sudo Misconfiguration
 
 **Objective:** Identify possible privilege escalation paths.
 
@@ -270,8 +270,7 @@ The identified security weaknesses could allow an attacker to compromise the tar
 - **Privilege Escalation:** Excessive sudo permissions could allow a standard user to obtain root-level access.
 - **Sensitive Information Exposure:** Root-level access could expose confidential files, system configurations, and other sensitive information.
 - **Complete System Compromise:** Combining these weaknesses could result in full control of the target machine, affecting system confidentiality, integrity, and availability.
-
-
+---
 ## 7. Remediation Recommendations
 
 The following security improvements are recommended to prevent similar vulnerabilities:
@@ -286,7 +285,7 @@ The following security improvements are recommended to prevent similar vulnerabi
 
 ---
 
-## Final Result
+## 10. Final Result
 
 The penetration testing assessment was successfully completed within the authorized CTF lab environment.
 
