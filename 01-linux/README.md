@@ -114,7 +114,7 @@ A hint was discovered on the webpage. By decoding the hint using the NATO phonet
 
 ![Web Enumeration](Screenshots/3.webenumeration.png)
 
-### 3.4 SSH Authentication Testing
+#### 3.4 SSH Authentication Testing
 
 **Objective:** Identify weak SSH credentials.
 
