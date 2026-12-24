@@ -300,11 +300,9 @@ The penetration testing assessment was successfully completed within the authori
 - Successfully escalated privileges from a standard user to root.
 - Retrieved both user and root flags.
 
-**Overall Result:** Successful privilege escalation and complete system compromise were achieved within the authorized CTF lab environment.
-
+-----
 
 **Disclaimer:** This project was performed in an authorized CTF lab environment for educational and cybersecurity learning purposes only.
-
 ---
 
 **Focus Areas:** Linux Security | Vulnerability Assessment | Penetration Testing | Privilege Escalation
