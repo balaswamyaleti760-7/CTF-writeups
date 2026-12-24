@@ -17,7 +17,23 @@ The assessment involved network scanning, service enumeration, web reconnaissanc
 
 ---
 
-## 1. Target Information
+## Tools & Technologies
+
+The following tools were used during the assessment:
+
+| Tool | Purpose |
+|---|---|
+| Kali Linux | Penetration Testing Environment |
+| ARP Scan | Network Discovery |
+| Nmap | Port and Service Enumeration |
+| Web Browser | Web Application Reconnaissance |
+| Hydra | SSH Authentication Testing |
+| SSH | Remote System Access |
+| GTFOBins | Linux Privilege Escalation Reference |
+
+
+## Assessment Methodology
+### 1. Target Information
 
 | Parameter | Details |
 |---|---|
@@ -31,22 +47,6 @@ The assessment involved network scanning, service enumeration, web reconnaissanc
 | Initial Access | SSH |
 | Privilege Escalation | Sudo Misconfiguration |
 | Final Access | Root |
-
----
-
-## 2. Tools & Technologies
-
-The following tools were used during the assessment:
-
-| Tool | Purpose |
-|---|---|
-| Kali Linux | Penetration Testing Environment |
-| ARP Scan | Network Discovery |
-| Nmap | Port and Service Enumeration |
-| Web Browser | Web Application Reconnaissance |
-| Hydra | SSH Authentication Testing |
-| SSH | Remote System Access |
-| GTFOBins | Linux Privilege Escalation Reference |
 
 ---
 
