@@ -268,17 +268,11 @@ c8aaf0f3189e000006c305bbfcbeb790
 The following security improvements are recommended to prevent similar vulnerabilities:
 
 1. **Secure Web Applications:** Remove sensitive information and account-related hints from publicly accessible pages.
-
 2. **Strengthen Authentication:** Enforce strong, unique passwords and implement appropriate SSH authentication protections.
-
 3. **Secure SSH Configuration:** Prefer key-based authentication and restrict remote login access.
-
 4. **Review Sudo Permissions:** Remove unnecessary privileged access to binaries such as `find`.
-
 5. **Apply Least Privilege:** Grant users only the permissions required to perform their responsibilities.
-
 6. **Continuous Security Auditing:** Perform regular vulnerability assessments and configuration reviews.
-
 7. **Monitor System Activity:** Monitor authentication failures, SSH access, and privileged command execution.
 
 ---
