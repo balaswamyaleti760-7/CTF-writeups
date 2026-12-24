@@ -60,19 +60,19 @@ The recovered account was used to establish an SSH session to the target. The sh
 
 ### 6. Privilege escalation
 
-After obtaining SSH access, I examined additional clues on the machine. One clue referred to listening to the song **“Hall of Fame” by will.i.am**. The hint indicated that a word used in class would help identify the root user's password.
+The Rocket user's home directory contained a file named `thanos`. Its contents indicated that Gamora was looking for `dontread.txt`.
 
-Using the clue, I obtained root-level access and accessed `rootflag.txt`.
+![Contents of the thanos clue](Screenshots/07-post-login-clue.png)
 
-**The root password and flag value are intentionally not published.**
+The `dontread.txt` file was located under `/usr/bin/`. Its contents referred to **“Hall of fame by william”** and indicated that the clue could help identify the root user's password. The password value is omitted.
 
-![Root password clue](./Screenshots/07-root-clue.png)
+![dontread.txt clue](Screenshots/08-local-file-clue.png)
 
 ### 7. Root Access Verification
 
 Following the supplied clue led to successful root login in the lab. The root shell and the presence of `rootflag.txt` confirmed root-level access. The flag value is redacted.
 
-![Root access – sensitive values redacted](./Screenshots/08-root-access-redacted.png)
+![Root access confirmation](Screenshots/09-root-access-confirmation.png)
 
 **Result:** Full root-level access obtained in the training environment.
 
