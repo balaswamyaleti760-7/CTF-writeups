@@ -2,12 +2,10 @@
 
 # IB Series 1 – Linux CTF | Penetration Testing Report
 
-**Author:** Aleti Balaswamy  
-**Domain:** Cybersecurity | Penetration Testing  
-**Platform:** Linux  
-**Assessment Type:** CTF / Vulnerability Assessment  
-**Target:** IB Series 1  
-**Status:** Successfully Compromised
+![Category](https://img.shields.io/badge/Category-Penetration%20Testing-blue)
+![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-black)
+![Focus](https://img.shields.io/badge/Focus-Privilege%20Escalation-red)
+![Status](https://img.shields.io/badge/Status-Completed-success)
 
 ---
 
@@ -23,7 +21,7 @@ The assessment successfully identified multiple security weaknesses that allowed
 
 ---
 
-## 2. Target Information
+## 1. Target Information
 
 | Parameter | Details |
 |---|---|
@@ -40,7 +38,7 @@ The assessment successfully identified multiple security weaknesses that allowed
 
 ---
 
-## 3. Tools & Technologies
+## 2. Tools & Technologies
 
 The following tools were used during the assessment:
 
@@ -56,7 +54,7 @@ The following tools were used during the assessment:
 
 ---
 
-## 4. Identified Security Weaknesses
+## 3. Identified Security Weaknesses
 
 The following security weaknesses were identified during the assessment.
 
@@ -70,9 +68,9 @@ The following security weaknesses were identified during the assessment.
 
 ---
 
-## 5. Vulnerability Assessment & Exploitation
+## 4. Vulnerability Assessment & Exploitation
 
-### 5.1 Network Discovery
+### 4.1 Network Discovery
 
 **Objective:** Identify active devices in the local network.
 
@@ -90,7 +88,7 @@ The target machine was discovered with the IP address `10.10.10.51`.
 
 ---
 
-### 5.2 Port & Service Enumeration
+### 4.2 Port & Service Enumeration
 
 **Objective:** Identify open ports and running services.
 
@@ -115,7 +113,7 @@ The scan identified SSH and HTTP services running on the target machine.
 
 ---
 
-### 5.3 Web Application Enumeration
+### 4.3 Web Application Enumeration
 
 **Objective:** Identify useful information exposed by the web application.
 
@@ -133,7 +131,7 @@ A hint was discovered on the webpage. By decoding the hint using the NATO phonet
 
 ---
 
-### 5.4 SSH Authentication Testing
+### 4.4 SSH Authentication Testing
 
 **Objective:** Identify weak SSH credentials.
 
@@ -160,7 +158,7 @@ The weak password allowed successful SSH authentication.
 
 ---
 
-### 5.5 Initial Access – SSH Login
+### 4.5 Initial Access – SSH Login
 
 The discovered credentials were used to establish an SSH connection.
 
@@ -178,7 +176,7 @@ Successful authentication provided shell access to the target system as the `bel
 
 ---
 
-### 5.6 User Flag Retrieval
+### 4.6 User Flag Retrieval
 
 After obtaining initial access, the user's home directory was examined.
 
@@ -203,7 +201,7 @@ f4e690f638c01bd8a19fb1349d40519c
 
 ---
 
-### 5.7 Privilege Escalation – Sudo Misconfiguration
+### 5 Privilege Escalation – Sudo Misconfiguration
 
 **Objective:** Identify possible privilege escalation paths.
 
@@ -235,7 +233,7 @@ The command successfully provided a root shell.
 
 ---
 
-### 5.8 Root Flag Retrieval
+### 5.1 Root Flag Retrieval
 
 After successful privilege escalation, root access was verified.
 
@@ -285,7 +283,7 @@ The following security improvements are recommended to prevent similar vulnerabi
 
 ---
 
-## 8. Final Result
+## Final Result
 
 The penetration testing assessment was successfully completed.
 
@@ -318,7 +316,7 @@ The penetration testing assessment was successfully completed.
 
 ---
 
-## 9. Conclusion
+## Conclusion
 
 This assessment provided practical experience in Linux penetration testing, network enumeration, authentication security testing, SSH exploitation, and privilege escalation.
 
@@ -328,7 +326,7 @@ It also highlighted the importance of strong authentication, secure system confi
 
 ---
 
-## 10. Disclaimer
+## Disclaimer
 
 This project is intended strictly for educational purposes, cybersecurity learning, and authorized penetration testing environments.
 
