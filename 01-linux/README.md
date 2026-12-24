@@ -261,9 +261,18 @@ c8aaf0f3189e000006c305bbfcbeb790
 ![Root Flag](Screenshots/8.rootflag.png)
 
 ---
+## 6. Security Impact
+
+The identified security weaknesses could allow an attacker to compromise the target Linux system.
+
+- **Unauthorized Access:** Weak SSH credentials could allow unauthorized remote access to the system.
+- **Account Compromise:** Exposed username information could help attackers identify valid system accounts.
+- **Privilege Escalation:** Excessive sudo permissions could allow a standard user to obtain root-level access.
+- **Sensitive Information Exposure:** Root-level access could expose confidential files, system configurations, and other sensitive information.
+- **Complete System Compromise:** Combining these weaknesses could result in full control of the target machine, affecting system confidentiality, integrity, and availability.
 
 
-## 6. Final Remediation Recommendations
+## 7. Remediation Recommendations
 
 The following security improvements are recommended to prevent similar vulnerabilities:
 
@@ -279,36 +288,20 @@ The following security improvements are recommended to prevent similar vulnerabi
 
 ## Final Result
 
-The penetration testing assessment was successfully completed.
+The penetration testing assessment was successfully completed within the authorized CTF lab environment.
 
-**Assessment Results:**
+**Key Outcomes:**
 
-| Assessment Stage | Result |
-|---|---|
-| Network Discovery | Successful |
-| Port & Service Enumeration | Successful |
-| Web Enumeration | Successful |
-| Username Discovery | Successful |
-| SSH Authentication | Successful |
-| Initial System Access | Successful |
-| User Flag Retrieval | Successful |
-| Privilege Escalation | Successful |
-| Root Access | Successful |
-| Root Flag Retrieval | Successful |
-
-**Final Outcome:**
-
-- Identified exposed network services.
+- Identified exposed network services through enumeration.
 - Discovered a valid username through web enumeration.
 - Identified weak SSH credentials.
-- Obtained initial access to the Linux system.
-- Identified excessive sudo permissions.
-- Successfully escalated privileges to root.
+- Successfully obtained initial access to the Linux system.
+- Identified excessive sudo privileges.
+- Successfully escalated privileges from a standard user to root.
 - Retrieved both user and root flags.
 
-**Overall Result:** Complete system compromise was achieved within the authorized CTF lab environment.
+**Overall Result:** Successful privilege escalation and complete system compromise were achieved within the authorized CTF lab environment.
 
----
 
 ## Conclusion
 
@@ -328,5 +321,4 @@ All testing activities were performed against an intentionally vulnerable CTF la
 
 ---
 
-**Author:** Aleti Balaswamy  
 **Focus Areas:** Linux Security | Vulnerability Assessment | Penetration Testing | Privilege Escalation
