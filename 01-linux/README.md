@@ -14,6 +14,9 @@ This project demonstrates a practical penetration testing assessment of the IB S
 
 The assessment involved network scanning, service enumeration, web reconnaissance, SSH authentication testing, and Linux privilege escalation. By exploiting the identified weaknesses, initial access was obtained and root-level privileges were successfully achieved.
 
+> Note: Sensitive lab details, including the target IP address, port information, usernames, passwords, and flag values, have been hidden in this public write-up to maintain confidentiality and prevent unauthorized reuse of the information. These details are available only in the authorized CTF lab environment.
+
+
 ## Tools & Technologies
 
 The following tools were used during the assessment:
