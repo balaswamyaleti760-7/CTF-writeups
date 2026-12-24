@@ -201,7 +201,7 @@ f4e690f638c01bd8a19fb1349d40519c
 
 ---
 
-## 5 Privilege Escalation – Sudo Misconfiguration
+## 5 . Privilege Escalation – Sudo Misconfiguration
 
 **Objective:** Identify possible privilege escalation paths.
 
