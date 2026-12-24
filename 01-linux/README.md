@@ -302,7 +302,8 @@ The penetration testing assessment was successfully completed within the authori
 
 -----
 
-**Disclaimer:** This project was performed in an authorized CTF lab environment for educational and cybersecurity learning purposes only.
----
+**Disclaimer:**  This project was performed in an authorized CTF lab environment for educational and cybersecurity learning purposes only.
+
+-----
 
 **Focus Areas:** Linux Security | Vulnerability Assessment | Penetration Testing | Privilege Escalation
