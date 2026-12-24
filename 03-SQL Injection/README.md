@@ -9,11 +9,11 @@ This repository documents my assessment of the **Reacher** machine. The main fin
 
 ## Target Information & Tools
 
-**Machine:** Reacher  
+**Machine:** Reacher 
+**Target OS:** Linux 
+**Tools Used:** Nmap, DIRB, SSH  
 **Category:** CTF – Web Application Security / Linux Privilege Escalation  
 **Environment:** Authorized, isolated training-lab virtual machine (VirtualBox)  
-**Target OS:** Linux  
-**Tools Used:** Nmap, DIRB, SSH  
 **Status:** Completed – Successfully obtained administrative access, SSH user access, and root access.
 
 ## Vulnerability Details
@@ -111,3 +111,5 @@ Overall, this vulnerability chain could result in complete compromise of the Rea
 - Reviewed the impact and remediation of a chained vulnerability.
 
 ----
+
+**Disclaimer :** This assessment was carried out in an authorized, isolated training-lab environment. No production systems or third-party assets were involved.
