@@ -9,9 +9,9 @@ This repository documents my assessment of the **Reacher** machine. The main fin
 
 ## Target Information & Tools
 
-**Machine:** Reacher 
-**Target OS:** Linux 
-**Tools Used:** Nmap, DIRB, SSH  
+**Machine:** Reacher                                                                                                  
+**Target OS:** Linux                                                                                           
+**Tools Used:** Nmap, DIRB, SSH                                       
 **Category:** CTF – Web Application Security / Linux Privilege Escalation  
 **Environment:** Authorized, isolated training-lab virtual machine (VirtualBox)  
 **Status:** Completed – Successfully obtained administrative access, SSH user access, and root access.
