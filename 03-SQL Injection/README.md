@@ -25,23 +25,21 @@ Performed an Nmap scan against the target to identify open ports and running ser
 
 ![Nmap service scan](./Screenshots/01-nmap-scan.png)
 
-### 2. Directory enumeration
+### 2. Web Enumeration
 
-I used DIRB to enumerate directories and files on the web server. During enumeration, I discovered `secrets.txt` and the `/secrets/` directory, which contained the Admin Login page.
+The HTTP service was enumerated with DIRB. The scan identified the /secrets/ directory, which returned HTTP 200 and was selected for further inspection.
 
 ![DIRB directory enumeration](./Screenshots/02-directory-enumeration.png)
 
-### 3. Locate the Admin Login page
+### 3. Admin Login Discovery
 
-I opened the discovered `/secrets/` resource and identified the Admin Login form.
+Browsing to /secrets/ displayed an Admin Login page containing username and password fields.
 
 ![Admin Login page](./Screenshots/03-admin-login-page.png)
 
 ### 4. Exploitation — SQL Injection Authentication Bypass
 
 The username field was tested with a SQL-injection-style input to determine whether user-controlled input was being handled safely by the application's authentication logic.
-
-This confirmed access to the Admin Panel.
 
 ![SQL Injection test](./Screenshots/04-sqli-test.png)
 
