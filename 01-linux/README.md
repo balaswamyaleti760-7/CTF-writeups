@@ -2,7 +2,7 @@
 
 # IB Series 1 – Linux CTF | Penetration Testing Report
 
-![Category](https://img.shields.io/badge/Category-Penetration%20Testing-blue)
+![Category](https://img.shields.io/badge/Category-Network%20Penetration%20Testing-blue)
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-black)
 ![Focus](https://img.shields.io/badge/Focus-Privilege%20Escalation-red)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
@@ -29,8 +29,8 @@ The following tools were used during the assessment:
 | GTFOBins | Linux Privilege Escalation Reference |
 
 
-# Assessment Methodology
-## 1. Target Information
+## Assessment Methodology
+### 1. Target Information
 
 | Parameter | Details |
 |---|---|
@@ -45,10 +45,7 @@ The following tools were used during the assessment:
 | Privilege Escalation | Sudo Misconfiguration |
 | Final Access | Root |
 
----
-
 ### 2. Identified Security Weaknesses
-
 The following security weaknesses were identified during the assessment.
 
 | ID | Security Finding | Severity |
@@ -104,9 +101,8 @@ The scan identified SSH and HTTP services running on the target machine.
 
 **Objective:** Identify useful information exposed by the web application.
 
-Target URL:
-
-http://10.10.10.51
+**Target URL:**
+          http://10.10.10.51
 
 A hint was discovered on the webpage. By decoding the hint using the NATO phonetic alphabet, the valid username `bell` was identified.
 
@@ -212,7 +208,6 @@ The command successfully provided a root shell.
 
 ![Sudo Privileges](Screenshots/7.sudorights.png)
 
----
 
 #### 4.1 Root Flag Retrieval
 
@@ -241,9 +236,9 @@ c8aaf0f3189e000006c305bbfcbeb790
 
 ![Root Flag](Screenshots/8.rootflag.png)
 
----
-### 5. Security Impact
 
+### 5. Security Impact
+---
 The identified security weaknesses could allow an attacker to compromise the target Linux system.
 
 - **Unauthorized Access:** Weak SSH credentials could allow unauthorized remote access to the system.
@@ -251,9 +246,9 @@ The identified security weaknesses could allow an attacker to compromise the tar
 - **Privilege Escalation:** Excessive sudo permissions could allow a standard user to obtain root-level access.
 - **Sensitive Information Exposure:** Root-level access could expose confidential files, system configurations, and other sensitive information.
 - **Complete System Compromise:** Combining these weaknesses could result in full control of the target machine, affecting system confidentiality, integrity, and availability.
----
-### 6. Remediation Recommendations
 
+### 6. Remediation Recommendations
+----
 The following security improvements are recommended to prevent similar vulnerabilities:
 
 1. **Secure Web Applications:** Remove sensitive information and account-related hints from publicly accessible pages.
@@ -264,10 +259,9 @@ The following security improvements are recommended to prevent similar vulnerabi
 6. **Continuous Security Auditing:** Perform regular vulnerability assessments and configuration reviews.
 7. **Monitor System Activity:** Monitor authentication failures, SSH access, and privileged command execution.
 
----
 
 ### 7. Final Result
-
+----
 The penetration testing assessment was successfully completed within the authorized CTF lab environment.
 
 **Key Outcomes:**
