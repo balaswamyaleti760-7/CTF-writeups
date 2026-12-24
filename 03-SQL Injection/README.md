@@ -72,7 +72,7 @@ The `dontread.txt` file was located under `/usr/bin/`. Its contents referred to 
 
 Following the supplied clue led to successful root login in the lab. The root shell and the presence of `rootflag.txt` confirmed root-level access. The flag value is redacted.
 
-![Root access confirmation](Screenshots/09-root-access-confirmation.png)
+![09-root-access-redacted.png](Screenshots/09-root-access-redacted.png)
 
 **Result:** Full root-level access obtained in the training environment.
 
