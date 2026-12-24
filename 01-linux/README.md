@@ -7,15 +7,12 @@
 ![Focus](https://img.shields.io/badge/Focus-Privilege%20Escalation-red)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
----
 
 ## Project Overview
 
 This project demonstrates a practical penetration testing assessment of the IB Series 1 Linux machine in an authorized CTF lab environment. The objective was to identify exposed services, enumerate the target, and discover potential security weaknesses.
 
 The assessment involved network scanning, service enumeration, web reconnaissance, SSH authentication testing, and Linux privilege escalation. By exploiting the identified weaknesses, initial access was obtained and root-level privileges were successfully achieved.
-
----
 
 ## Tools & Technologies
 
@@ -32,8 +29,8 @@ The following tools were used during the assessment:
 | GTFOBins | Linux Privilege Escalation Reference |
 
 
-## Assessment Methodology
-### 1. Target Information
+# Assessment Methodology
+## 1. Target Information
 
 | Parameter | Details |
 |---|---|
@@ -50,7 +47,7 @@ The following tools were used during the assessment:
 
 ---
 
-## 3. Identified Security Weaknesses
+### 2. Identified Security Weaknesses
 
 The following security weaknesses were identified during the assessment.
 
@@ -62,11 +59,9 @@ The following security weaknesses were identified during the assessment.
 
 *Severity ratings are indicative assessment ratings based on the observed impact in this lab environment.*
 
+### 3. Vulnerability Assessment & Exploitation
 ---
-
-## 4. Vulnerability Assessment & Exploitation
-
-### 4.1 Network Discovery
+#### 3.1 Network Discovery
 
 **Objective:** Identify active devices in the local network.
 
@@ -82,9 +77,7 @@ The target machine was discovered with the IP address `10.10.10.51`.
 
 ![IP Discovery](Screenshots/1.findingip.png)
 
----
-
-### 4.2 Port & Service Enumeration
+#### 3.2 Port & Service Enumeration
 
 **Objective:** Identify open ports and running services.
 
@@ -107,9 +100,7 @@ The scan identified SSH and HTTP services running on the target machine.
 
 ![Nmap Service Scan](Screenshots/2.servicescan.png)
 
----
-
-### 4.3 Web Application Enumeration
+#### 3.3 Web Application Enumeration
 
 **Objective:** Identify useful information exposed by the web application.
 
@@ -125,9 +116,7 @@ A hint was discovered on the webpage. By decoding the hint using the NATO phonet
 
 ![Web Enumeration](Screenshots/3.webenumeration.png)
 
----
-
-### 4.4 SSH Authentication Testing
+### 3.4 SSH Authentication Testing
 
 **Objective:** Identify weak SSH credentials.
 
@@ -152,9 +141,7 @@ The weak password allowed successful SSH authentication.
 
 ![Hydra Password Discovery](Screenshots/4.hydra.png)
 
----
-
-### 4.5 Initial Access – SSH Login
+#### 3.5 Initial Access – SSH Login
 
 The discovered credentials were used to establish an SSH connection.
 
@@ -170,9 +157,7 @@ Successful authentication provided shell access to the target system as the `bel
 
 ![SSH Login](Screenshots/5.ssh%20login.png)
 
----
-
-### 4.6 User Flag Retrieval
+#### 3.6 User Flag Retrieval
 
 After obtaining initial access, the user's home directory was examined.
 
@@ -195,9 +180,9 @@ f4e690f638c01bd8a19fb1349d40519c
 
 ![User Flag](Screenshots/6.userflag.png)
 
----
+### 4 . Privilege Escalation – Sudo Misconfiguration
 
-## 5 . Privilege Escalation – Sudo Misconfiguration
+---
 
 **Objective:** Identify possible privilege escalation paths.
 
@@ -229,7 +214,7 @@ The command successfully provided a root shell.
 
 ---
 
-### 5.1 Root Flag Retrieval
+#### 4.1 Root Flag Retrieval
 
 After successful privilege escalation, root access was verified.
 
@@ -257,7 +242,7 @@ c8aaf0f3189e000006c305bbfcbeb790
 ![Root Flag](Screenshots/8.rootflag.png)
 
 ---
-## 6. Security Impact
+### 5. Security Impact
 
 The identified security weaknesses could allow an attacker to compromise the target Linux system.
 
@@ -267,7 +252,7 @@ The identified security weaknesses could allow an attacker to compromise the tar
 - **Sensitive Information Exposure:** Root-level access could expose confidential files, system configurations, and other sensitive information.
 - **Complete System Compromise:** Combining these weaknesses could result in full control of the target machine, affecting system confidentiality, integrity, and availability.
 ---
-## 7. Remediation Recommendations
+### 6. Remediation Recommendations
 
 The following security improvements are recommended to prevent similar vulnerabilities:
 
@@ -281,7 +266,7 @@ The following security improvements are recommended to prevent similar vulnerabi
 
 ---
 
-## 10. Final Result
+### 7. Final Result
 
 The penetration testing assessment was successfully completed within the authorized CTF lab environment.
 
