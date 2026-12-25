@@ -9,7 +9,7 @@
 
 ## Project Overview
 
-This project demonstrates a practical penetration testing assessment of the IB Series 1 Linux machine in an authorized CTF lab environment. The objective was to identify exposed services, enumerate the target, and discover potential security weaknesses.
+This project demonstrates a practical penetration testing assessment of the **IB Series 1** Linux machine in an authorized CTF lab environment. The objective was to identify exposed services, enumerate the target, and discover potential security weaknesses.
 
 The assessment involved network scanning, service enumeration, web reconnaissance, SSH authentication testing, and Linux privilege escalation. By exploiting the identified weaknesses, initial access was obtained and root-level privileges were successfully achieved.
 
