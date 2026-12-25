@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-This project demonstrates a security assessment of the **Reacher machine** in an isolated training-lab environment. The assessment involved network service discovery, web directory enumeration, testing the administrative login functionality for SQL Injection (SQLi), obtaining SSH access using information discovered through the web application, and performing local privilege escalation by following clues identified on the target system.
+This project demonstrates a security assessment of the **Reacher machine** in an isolated training-lab environment. The assessment involved network service discovery, web directory enumeration, testing the administrative login functionality for SQL Injection , obtaining SSH access using information discovered through the web application, and performing local privilege escalation by following clues identified on the target system.
 
 > **Lab-use note:** This write-up is based on a controlled CTF/lab exercise. IP addresses have been redacted from the screenshots. Account passwords and the root flag are intentionally omitted from this public version.
 
