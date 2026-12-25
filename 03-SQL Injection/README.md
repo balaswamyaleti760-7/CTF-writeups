@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-This repository documents my assessment of the **Reacher** machine. The main finding was an **SQL Injection vulnerability** in the Admin Login page under `/secrets/`. The authentication bypass exposed clues that led to SSH access and, later, root-level access.
+This write-up documents an assessment of the **Reacher machine** in an isolated training-lab environment. The engagement involved service discovery, web directory enumeration, testing an administrative login for SQL injection, obtaining SSH access using information revealed by the application, and following local clues to achieve root-level access.
 
 > **Lab-use note:** This write-up is based on a controlled CTF/lab exercise. IP addresses have been redacted from the screenshots. Account passwords and the root flag are intentionally omitted from this public version.
 
